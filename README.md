@@ -59,17 +59,12 @@ ai-tech-news-digest-agent/
 │
 ├── data/
 │
-├── reports/
-│
-├── .venv/
-│
 ├── feeds.py
 ├── fetch_news.py
 ├── generate_digest.py
 ├── run_agent.bat
 │
 ├── requirements.txt
-├── .env
 ├── .gitignore
 └── README.md
 ```
@@ -79,7 +74,7 @@ ai-tech-news-digest-agent/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git clone https://github.com/sugam-3/ai-tech-news-digest-agent.git
 cd ai-tech-news-digest-agent
 ```
 
@@ -92,7 +87,7 @@ py -3.12 -m venv .venv
 ### 3. Activate the virtual environment
 
 ```bash
-.venv\Scripts\activate
+.venv\Scripts\activate.bat
 ```
 
 ### 4. Install dependencies
